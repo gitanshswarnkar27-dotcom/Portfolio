@@ -20,7 +20,7 @@ function LeetCodeBadgeIcon() {
 
 function GitHubBadgeIcon() {
   return (
-    <svg viewBox="0 0 24 24" fill="currentColor" className="w-7 h-7 text-white" aria-hidden="true">
+    <svg viewBox="0 0 24 24" fill="currentColor" className="w-7 h-7 text-[#0ef]" aria-hidden="true">
       <path
         fillRule="evenodd"
         clipRule="evenodd"
@@ -98,10 +98,7 @@ export default function CodingProfiles() {
   }, [leetcode.username, leetcode.fallbackStats, github.username, github.fallbackStats]);
 
   return (
-    <section
-      id="profiles"
-      className="relative z-10 py-28 px-6 bg-gradient-to-b from-slate-950/90 via-slate-950/80 to-slate-950/95"
-    >
+    <section id="profiles" className="relative z-10 py-20 px-[6%] lg:px-[10%]">
       <div className="max-w-6xl mx-auto">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -110,10 +107,10 @@ export default function CodingProfiles() {
           transition={{ duration: 0.5 }}
           className="mb-12"
         >
-          <h2 className="text-3xl md:text-4xl font-bold text-teal-400 mb-3">
-            Coding Profiles
+          <h2 className="ocean-subtitle mb-3">
+            Coding <span className="text-white">Profiles</span>
           </h2>
-          <p className="text-gray-400 text-sm sm:text-base max-w-2xl">
+          <p className="text-center text-white/60 text-sm sm:text-base max-w-2xl mx-auto">
             Explore my Data Structures &amp; Algorithms rank and solved questions on LeetCode and repositories on GitHub.
           </p>
         </motion.div>
@@ -125,31 +122,31 @@ export default function CodingProfiles() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.15 }}
             transition={{ duration: 0.45 }}
-            className="group rounded-2xl p-7 sm:p-8 bg-slate-900/45 backdrop-blur-sm border border-gray-700/70 hover:border-amber-400/80 hover:shadow-[0_0_32px_rgba(251,191,36,0.22)] hover:-translate-y-1 transition-all duration-300 flex flex-col"
+            className="group rounded-[15px] p-7 bg-white/[0.03] backdrop-blur-md border border-[#0ef] hover:shadow-[0_0_32px_rgba(0,238,255,0.22)] hover:-translate-y-1.5 transition-all duration-300 flex flex-col"
           >
-            <div className="flex items-start justify-between gap-4 mb-6">
+            <div className="flex flex-wrap items-start justify-between gap-4 mb-6">
               <div className="flex items-center gap-4">
-                <div className="w-14 h-14 rounded-xl bg-amber-500/10 border border-amber-400/30 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+                <div className="w-14 h-14 rounded-xl bg-[#0ef]/10 border border-[#0ef]/40 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
                   <LeetCodeBadgeIcon />
                 </div>
                 <div>
-                  <h3 className="text-2xl font-bold text-white group-hover:text-amber-300 transition-colors">
+                  <h3 className="text-2xl font-bold text-[#0ef]">
                     {leetcode.platform}
                   </h3>
-                  <p className="text-xs sm:text-sm text-gray-400">
+                  <p className="text-xs sm:text-sm text-white/60 italic">
                     @{leetcode.username}
                   </p>
                 </div>
               </div>
 
-              <span className="shrink-0 px-3 py-1 rounded-full text-xs font-semibold text-amber-300 bg-amber-500/10 border border-amber-400/30">
+              <span className="shrink-0 px-3 py-1 rounded-full text-xs font-semibold text-[#0ef] bg-[#0ef]/10 border border-[#0ef]/35">
                 {leetcode.tagline}
               </span>
             </div>
 
             <div className="grid grid-cols-2 gap-3 mb-5">
-              <div className="rounded-xl bg-slate-950/70 border border-amber-400/25 p-4">
-                <div className="flex items-center gap-1.5 text-[11px] uppercase tracking-wider text-amber-300/90 font-semibold mb-1">
+              <div className="rounded-xl bg-[#000814]/60 border border-[#0ef]/30 p-4">
+                <div className="flex items-center gap-1.5 text-[11px] uppercase tracking-wider text-[#0ef] font-semibold mb-1">
                   <Trophy className="w-3.5 h-3.5" />
                   <span>Global Rank</span>
                 </div>
@@ -158,8 +155,8 @@ export default function CodingProfiles() {
                 </p>
               </div>
 
-              <div className="rounded-xl bg-slate-950/70 border border-amber-400/25 p-4">
-                <div className="flex items-center gap-1.5 text-[11px] uppercase tracking-wider text-amber-300/90 font-semibold mb-1">
+              <div className="rounded-xl bg-[#000814]/60 border border-[#0ef]/30 p-4">
+                <div className="flex items-center gap-1.5 text-[11px] uppercase tracking-wider text-[#0ef] font-semibold mb-1">
                   <CheckCircle2 className="w-3.5 h-3.5" />
                   <span>Total Questions</span>
                 </div>
@@ -170,18 +167,18 @@ export default function CodingProfiles() {
             </div>
 
             <div className="flex flex-wrap gap-2 mb-5">
-              <span className="px-3 py-1 rounded-full text-xs font-medium text-emerald-300 border border-emerald-400/30 bg-emerald-400/5">
+              <span className="px-3 py-1 rounded-full text-xs font-medium text-emerald-300 border border-emerald-400/35 bg-emerald-400/10">
                 Easy: {lcStats.easy}
               </span>
-              <span className="px-3 py-1 rounded-full text-xs font-medium text-amber-300 border border-amber-400/30 bg-amber-400/5">
+              <span className="px-3 py-1 rounded-full text-xs font-medium text-amber-300 border border-amber-400/35 bg-amber-400/10">
                 Medium: {lcStats.medium}
               </span>
-              <span className="px-3 py-1 rounded-full text-xs font-medium text-rose-300 border border-rose-400/30 bg-rose-400/5">
+              <span className="px-3 py-1 rounded-full text-xs font-medium text-rose-300 border border-rose-400/35 bg-rose-400/10">
                 Hard: {lcStats.hard}
               </span>
             </div>
 
-            <p className="text-gray-300 text-sm leading-relaxed mb-7">
+            <p className="text-white/75 text-sm leading-relaxed mb-7">
               {leetcode.description}
             </p>
 
@@ -189,7 +186,7 @@ export default function CodingProfiles() {
               href={profileData.social.leetcode}
               target="_blank"
               rel="noreferrer"
-              className="mt-auto inline-flex items-center justify-center gap-2 w-full sm:w-fit px-6 py-3 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-semibold text-sm shadow-[0_0_24px_rgba(251,191,36,0.3)] transition-all duration-200"
+              className="mt-auto ocean-btn w-full sm:w-fit"
             >
               <span>{leetcode.cta}</span>
               <ArrowUpRight className="w-4 h-4" />
@@ -202,31 +199,31 @@ export default function CodingProfiles() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.15 }}
             transition={{ duration: 0.45, delay: 0.08 }}
-            className="group rounded-2xl p-7 sm:p-8 bg-slate-900/45 backdrop-blur-sm border border-gray-700/70 hover:border-teal-400 hover:shadow-[0_0_32px_rgba(45,212,191,0.28)] hover:-translate-y-1 transition-all duration-300 flex flex-col"
+            className="group rounded-[15px] p-7 bg-white/[0.03] backdrop-blur-md border border-[#0ef] hover:shadow-[0_0_32px_rgba(0,238,255,0.22)] hover:-translate-y-1.5 transition-all duration-300 flex flex-col"
           >
-            <div className="flex items-start justify-between gap-4 mb-6">
+            <div className="flex flex-wrap items-start justify-between gap-4 mb-6">
               <div className="flex items-center gap-4">
-                <div className="w-14 h-14 rounded-xl bg-teal-500/10 border border-teal-400/30 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+                <div className="w-14 h-14 rounded-xl bg-[#0ef]/10 border border-[#0ef]/40 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
                   <GitHubBadgeIcon />
                 </div>
                 <div>
-                  <h3 className="text-2xl font-bold text-white group-hover:text-teal-300 transition-colors">
+                  <h3 className="text-2xl font-bold text-[#0ef]">
                     {github.platform}
                   </h3>
-                  <p className="text-xs sm:text-sm text-gray-400">
+                  <p className="text-xs sm:text-sm text-white/60 italic">
                     @{github.username}
                   </p>
                 </div>
               </div>
 
-              <span className="shrink-0 px-3 py-1 rounded-full text-xs font-semibold text-teal-300 bg-teal-500/10 border border-teal-400/30">
+              <span className="shrink-0 px-3 py-1 rounded-full text-xs font-semibold text-[#0ef] bg-[#0ef]/10 border border-[#0ef]/35">
                 {github.tagline}
               </span>
             </div>
 
             <div className="grid grid-cols-2 gap-3 mb-5">
-              <div className="rounded-xl bg-slate-950/70 border border-teal-400/25 p-4">
-                <div className="flex items-center gap-1.5 text-[11px] uppercase tracking-wider text-teal-300/90 font-semibold mb-1">
+              <div className="rounded-xl bg-[#000814]/60 border border-[#0ef]/30 p-4">
+                <div className="flex items-center gap-1.5 text-[11px] uppercase tracking-wider text-[#0ef] font-semibold mb-1">
                   <FolderGit2 className="w-3.5 h-3.5" />
                   <span>Repositories</span>
                 </div>
@@ -235,8 +232,8 @@ export default function CodingProfiles() {
                 </p>
               </div>
 
-              <div className="rounded-xl bg-slate-950/70 border border-teal-400/25 p-4">
-                <div className="flex items-center gap-1.5 text-[11px] uppercase tracking-wider text-teal-300/90 font-semibold mb-1">
+              <div className="rounded-xl bg-[#000814]/60 border border-[#0ef]/30 p-4">
+                <div className="flex items-center gap-1.5 text-[11px] uppercase tracking-wider text-[#0ef] font-semibold mb-1">
                   <Users className="w-3.5 h-3.5" />
                   <span>Followers</span>
                 </div>
@@ -250,14 +247,14 @@ export default function CodingProfiles() {
               {github.highlights.map((item) => (
                 <span
                   key={item}
-                  className="px-3 py-1 rounded-full text-xs font-medium text-teal-300 border border-teal-400/35 bg-teal-400/5"
+                  className="px-3 py-1 rounded-full text-xs font-medium text-[#0ef] border border-[#0ef]/40 bg-[#0ef]/10"
                 >
                   {item}
                 </span>
               ))}
             </div>
 
-            <p className="text-gray-300 text-sm leading-relaxed mb-7">
+            <p className="text-white/75 text-sm leading-relaxed mb-7">
               {github.description}
             </p>
 
@@ -265,7 +262,7 @@ export default function CodingProfiles() {
               href={profileData.social.github}
               target="_blank"
               rel="noreferrer"
-              className="mt-auto inline-flex items-center justify-center gap-2 w-full sm:w-fit px-6 py-3 rounded-xl bg-teal-500 hover:bg-teal-400 text-slate-950 font-semibold text-sm shadow-[0_0_24px_rgba(45,212,191,0.35)] transition-all duration-200"
+              className="mt-auto ocean-btn w-full sm:w-fit"
             >
               <span>{github.cta}</span>
               <ArrowUpRight className="w-4 h-4" />

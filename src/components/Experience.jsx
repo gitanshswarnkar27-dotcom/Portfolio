@@ -1,13 +1,10 @@
 import { motion } from "framer-motion";
-import { Award, Briefcase, GraduationCap, MapPin, Calendar } from "lucide-react";
+import { MapPin, Terminal } from "lucide-react";
 import { profileData } from "../data/portfolioData";
 
 export default function Experience() {
   return (
-    <section
-      id="experience"
-      className="relative z-10 py-28 px-6 bg-gradient-to-b from-slate-950/90 via-slate-950/80 to-slate-950/95"
-    >
+    <section id="experience" className="relative z-10 py-20 px-[6%] lg:px-[10%]">
       <div className="max-w-6xl mx-auto">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -16,139 +13,62 @@ export default function Experience() {
           transition={{ duration: 0.5 }}
           className="mb-12"
         >
-          <h2 className="text-3xl md:text-4xl font-bold text-teal-400 mb-3">
-            Experience &amp; Education
-          </h2>
-          <p className="text-gray-400 text-sm sm:text-base max-w-2xl">
-            Practical machine learning internship experience, academic milestones, and industry certifications.
+          <h2 className="ocean-subtitle mb-3">Experience</h2>
+          <p className="text-center text-white/60 text-sm sm:text-base max-w-2xl mx-auto">
+            Hands-on machine learning internship experience building and deploying data-driven products.
           </p>
         </motion.div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-12">
-          {/* Experience Column */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.15 }}
-            transition={{ duration: 0.45 }}
-            className="rounded-xl p-6 sm:p-7 bg-slate-900/40 backdrop-blur-sm border border-gray-700/70 hover:border-teal-400/70 hover:shadow-[0_0_25px_rgba(45,212,191,0.2)] transition-all duration-300"
-          >
-            <div className="flex items-center gap-3 mb-6">
-              <div className="w-10 h-10 rounded-lg bg-teal-500/10 border border-teal-400/30 flex items-center justify-center text-teal-400">
-                <Briefcase className="w-5 h-5" />
-              </div>
-              <h3 className="text-xl font-semibold text-white">Experience</h3>
-            </div>
-
-            <div className="space-y-6">
-              {profileData.experience.map((exp, idx) => (
-                <div
-                  key={idx}
-                  className="relative pl-5 border-l-2 border-teal-400/50 space-y-2.5"
-                >
-                  <span className="absolute -left-[7px] top-1.5 w-3 h-3 rounded-full bg-teal-400 shadow-[0_0_10px_#2dd4bf]" />
-                  <div className="flex flex-wrap items-center justify-between gap-2">
-                    <h4 className="text-lg font-semibold text-white">
-                      {exp.role}
-                    </h4>
-                    <span className="inline-flex items-center gap-1.5 text-xs font-medium text-teal-300 bg-teal-400/10 border border-teal-400/30 rounded-full px-3 py-1">
-                      <Calendar className="w-3.5 h-3.5" />
-                      {exp.period}
-                    </span>
-                  </div>
-
-                  <p className="text-sm font-medium text-teal-400">
-                    {exp.company}
-                  </p>
-                  <p className="inline-flex items-center gap-1.5 text-xs text-gray-400">
-                    <MapPin className="w-3.5 h-3.5 text-gray-500" />
-                    {exp.location}
-                  </p>
-
-                  <ul className="pt-2 space-y-2 text-sm text-gray-300 leading-relaxed">
-                    {exp.highlights.map((item, hIdx) => (
-                      <li key={hIdx} className="flex items-start gap-2.5">
-                        <span className="mt-2 w-1.5 h-1.5 rounded-full bg-teal-400 shrink-0" />
-                        <span>{item}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              ))}
-            </div>
-          </motion.div>
-
-          {/* Education Column */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.15 }}
-            transition={{ duration: 0.45, delay: 0.08 }}
-            className="rounded-xl p-6 sm:p-7 bg-slate-900/40 backdrop-blur-sm border border-gray-700/70 hover:border-teal-400/70 hover:shadow-[0_0_25px_rgba(45,212,191,0.2)] transition-all duration-300"
-          >
-            <div className="flex items-center gap-3 mb-6">
-              <div className="w-10 h-10 rounded-lg bg-teal-500/10 border border-teal-400/30 flex items-center justify-center text-teal-400">
-                <GraduationCap className="w-5 h-5" />
-              </div>
-              <h3 className="text-xl font-semibold text-white">Education</h3>
-            </div>
-
-            <div className="space-y-5">
-              {profileData.education.map((edu, idx) => (
-                <div
-                  key={idx}
-                  className="relative pl-5 border-l-2 border-gray-700 hover:border-teal-400/60 transition-colors pb-1"
-                >
-                  <span className="absolute -left-[6px] top-1.5 w-2.5 h-2.5 rounded-full bg-teal-400" />
-                  <div className="flex flex-wrap items-center justify-between gap-2">
-                    <h4 className="text-base font-semibold text-white">
-                      {edu.degree}
-                    </h4>
-                    <span className="text-xs font-semibold text-teal-300 bg-teal-400/10 border border-teal-400/30 rounded-full px-2.5 py-0.5">
-                      {edu.score}
-                    </span>
-                  </div>
-                  <p className="text-sm text-gray-300 mt-1">{edu.institution}</p>
-                  <p className="text-xs text-gray-500 mt-0.5">{edu.period}</p>
-                </div>
-              ))}
-            </div>
-          </motion.div>
-        </div>
-
-        {/* Certifications & Achievements */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.15 }}
-          transition={{ duration: 0.5 }}
+        <div
+          className={`grid gap-7 ${
+            profileData.experience.length === 1
+              ? "grid-cols-1 max-w-3xl mx-auto"
+              : "grid-cols-1 md:grid-cols-2"
+          }`}
         >
-          <div className="flex items-center gap-2.5 mb-5">
-            <Award className="w-5 h-5 text-teal-400" />
-            <h3 className="text-lg font-semibold text-white">
-              Certifications &amp; Achievements
-            </h3>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-            {profileData.certifications.map((cert, idx) => (
-              <div
-                key={idx}
-                className="rounded-lg border border-gray-700/70 bg-slate-900/30 backdrop-blur-sm p-4 hover:border-teal-400 hover:shadow-[0_0_20px_rgba(45,212,191,0.25)] transition-all duration-300 flex flex-col justify-between gap-2"
-              >
-                <div>
-                  <span className="inline-block text-[10px] font-semibold uppercase tracking-widest text-teal-400 mb-1.5">
-                    {cert.meta}
-                  </span>
-                  <h4 className="text-sm font-semibold text-white leading-snug">
-                    {cert.title}
-                  </h4>
-                </div>
-                <p className="text-xs text-gray-400">{cert.issuer}</p>
+          {profileData.experience.map((exp, idx) => (
+            <motion.article
+              key={idx}
+              initial={{ opacity: 0, y: 24 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.15 }}
+              transition={{ duration: 0.45, delay: idx * 0.08 }}
+              className="rounded-[15px] p-6 sm:p-7 bg-white/[0.03] border border-[#0ef] backdrop-blur-sm hover:-translate-y-1.5 hover:shadow-[0_0_26px_rgba(0,238,255,0.2)] transition-all duration-300"
+            >
+              <div className="flex flex-wrap items-baseline justify-between gap-2 mb-2">
+                <h3 className="text-xl font-bold text-[#0ef]">{exp.company}</h3>
+                <span className="text-[13px] italic text-white/60">{exp.period}</span>
               </div>
-            ))}
-          </div>
-        </motion.div>
+
+              <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
+                <p className="inline-flex items-center gap-2 text-base font-semibold text-white">
+                  <Terminal className="w-4 h-4 text-[#0ef]" />
+                  <span>{exp.role}</span>
+                </p>
+                <span className="inline-flex items-center gap-1.5 text-xs text-white/60">
+                  <MapPin className="w-3.5 h-3.5 text-[#0ef]" />
+                  {exp.location}
+                </span>
+              </div>
+
+              <ul className="space-y-2.5 text-[15px] text-white/65 leading-relaxed mb-4">
+                {exp.highlights.map((item, hIdx) => (
+                  <li key={hIdx} className="flex items-start gap-2.5">
+                    <span className="text-[#0ef] font-bold leading-6">&bull;</span>
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+
+              {exp.skillsSummary && (
+                <p className="text-sm text-white/85 pt-3 border-t border-white/10">
+                  <span className="font-bold text-white">Skills: </span>
+                  <span className="text-white/75">{exp.skillsSummary}</span>
+                </p>
+              )}
+            </motion.article>
+          ))}
+        </div>
       </div>
     </section>
   );

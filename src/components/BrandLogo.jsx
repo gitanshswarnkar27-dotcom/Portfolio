@@ -1,7 +1,7 @@
 import { useId } from "react";
 
 /**
- * Custom double-line gradient SVG monogram matching the teal-to-sky aesthetic.
+ * Custom double-line gradient SVG monogram matching the electric-cyan deep-ocean aesthetic.
  */
 export default function BrandLogo({ initial = "G", className = "w-10 h-10" }) {
   const gradId = useId();
@@ -17,7 +17,7 @@ export default function BrandLogo({ initial = "G", className = "w-10 h-10" }) {
     >
       <defs>
         <linearGradient id={gradId} x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
-          <stop offset="0%" stopColor="#2dd4bf" />
+          <stop offset="0%" stopColor="#00eeff" />
           <stop offset="100%" stopColor="#38bdf8" />
         </linearGradient>
       </defs>
@@ -57,7 +57,7 @@ export default function BrandLogo({ initial = "G", className = "w-10 h-10" }) {
             fill={`url(#${gradId})`}
             fontSize="28"
             fontWeight="700"
-            fontFamily="ui-sans-serif, system-ui, sans-serif"
+            fontFamily="Poppins, ui-sans-serif, system-ui, sans-serif"
           >
             {upper}
           </text>

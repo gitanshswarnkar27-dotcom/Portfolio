@@ -1,7 +1,14 @@
 export const profileData = {
   brandInitial: "G",
+  brandHandle: "Gitansh.dev",
   name: "Gitansh Soni",
   role: "Data Science & Machine Learning Engineer | Python Developer",
+  heroRoles: [
+    "ML Engineer",
+    "Data Scientist",
+    "Python Developer",
+    "DSA Problem Solver",
+  ],
   availability: "Open to ML & Software Opportunities",
   heroDescription:
     "Computer Science undergraduate with hands-on experience in Python, Machine Learning, and Data Science — building, evaluating, and deploying end-to-end ML products backed by strong DSA foundations.",
@@ -10,11 +17,42 @@ export const profileData = {
   location: "Udaipur, Rajasthan, India",
   replyNote: "I usually reply within 24 hours.",
   year: 2026,
+  resumeUrl: "/Gitansh_Soni_Resume.pdf",
+  resumeFileName: "Gitansh_Soni_Resume.pdf",
   social: {
     github: "https://github.com/gitanshswarnkar27-dotcom",
-    linkedin: "https://linkedin.com/",
+    linkedin: "https://www.linkedin.com/in/gitansh-soni-13082b375/",
     leetcode: "https://leetcode.com/u/Swarnkar_gitansh/",
   },
+  floatingBubbles: [
+    { label: "Python", top: "8%", left: "6%", delay: "0s" },
+    { label: "Scikit-learn", top: "4%", left: "62%", delay: "0.8s" },
+    { label: "TensorFlow", top: "30%", left: "74%", delay: "1.5s" },
+    { label: "Pandas", top: "36%", left: "-4%", delay: "2.1s" },
+    { label: "NumPy", top: "68%", left: "4%", delay: "1.1s" },
+    { label: "Streamlit", top: "66%", left: "70%", delay: "2.6s" },
+    { label: "SQL", top: "86%", left: "38%", delay: "1.8s" },
+  ],
+  services: [
+    {
+      iconKey: "ml",
+      title: "Machine Learning & NLP",
+      description:
+        "Building supervised and unsupervised models, neural networks, TF-IDF classifiers, and similarity engines with Scikit-learn, TensorFlow, and XGBoost.",
+    },
+    {
+      iconKey: "data",
+      title: "Data Science & Analytics",
+      description:
+        "End-to-end data preprocessing, feature engineering, exploratory data analysis, and BI dashboards using Pandas, NumPy, Matplotlib, Seaborn, SQL, and Power BI.",
+    },
+    {
+      iconKey: "deploy",
+      title: "Deployment & DSA Foundations",
+      description:
+        "Deploying interactive Streamlit ML web apps with live API integration, backed by 412+ solved LeetCode problems and core CS fundamentals.",
+    },
+  ],
   codingProfiles: {
     leetcode: {
       platform: "LeetCode",
@@ -99,6 +137,74 @@ export const profileData = {
     { name: "VS Code", iconKey: "vscode" },
     { name: "Data Structures & Algo", iconKey: "dsa" },
   ],
+  skillCategories: [
+    {
+      title: "Languages",
+      categoryKey: "languages",
+      items: [
+        { name: "Python", iconKey: "python" },
+        { name: "C++", iconKey: "cpp" },
+        { name: "C", iconKey: "c" },
+        { name: "JavaScript", iconKey: "javascript" },
+      ],
+      note: "Core programming languages for ML pipelines, DSA, and scripting.",
+    },
+    {
+      title: "ML & Deep Learning",
+      categoryKey: "ml",
+      items: [
+        { name: "Scikit-learn", iconKey: "sklearn" },
+        { name: "TensorFlow", iconKey: "tensorflow" },
+        { name: "XGBoost & TF-IDF", iconKey: "sklearn" },
+        { name: "Neural Networks", iconKey: "dsa" },
+      ],
+      note: "Model training, feature engineering, evaluation, and classification.",
+    },
+    {
+      title: "Data & Analytics",
+      categoryKey: "data",
+      items: [
+        { name: "Pandas", iconKey: "pandas" },
+        { name: "NumPy", iconKey: "numpy" },
+        { name: "Matplotlib", iconKey: "matplotlib" },
+        { name: "Seaborn", iconKey: "seaborn" },
+      ],
+      note: "Data preprocessing, EDA, and visual storytelling from raw datasets.",
+    },
+    {
+      title: "Apps & Databases",
+      categoryKey: "apps",
+      items: [
+        { name: "Streamlit", iconKey: "streamlit" },
+        { name: "SQL", iconKey: "sql" },
+        { name: "API Integration", iconKey: "javascript" },
+        { name: "Model Deployment", iconKey: "streamlit" },
+      ],
+      note: "Interactive ML product deployment and structured database querying.",
+    },
+    {
+      title: "Tools & Platforms",
+      categoryKey: "tools",
+      items: [
+        { name: "Git & GitHub", iconKey: "git" },
+        { name: "Jupyter Notebook", iconKey: "jupyter" },
+        { name: "VS Code", iconKey: "vscode" },
+        { name: "Power BI", iconKey: "matplotlib" },
+      ],
+      note: "Version control, experimentation notebooks, and BI reporting.",
+    },
+    {
+      title: "CS Fundamentals",
+      categoryKey: "cs",
+      items: [
+        { name: "Data Structures & Algo", iconKey: "dsa" },
+        { name: "OOP & DBMS", iconKey: "sql" },
+        { name: "Operating Systems", iconKey: "vscode" },
+        { name: "Computer Networks", iconKey: "git" },
+      ],
+      note: "Strong computer science foundations powering efficient engineering.",
+    },
+  ],
   experience: [
     {
       role: "Machine Learning Intern",
@@ -109,6 +215,7 @@ export const profileData = {
         "Assisted in developing and deploying Machine Learning solutions using Python and Scikit-learn.",
         "Worked on data preprocessing, feature engineering, model training, evaluation, and deployment for real-world ML applications.",
       ],
+      skillsSummary: "Python, Scikit-learn, Data Preprocessing, Feature Engineering, Model Deployment",
     },
   ],
   education: [
@@ -164,8 +271,14 @@ export const profileData = {
       category: "MACHINE LEARNING · DEPLOYED",
       title: "Movie Recommendation System",
       badge: "TMDB API + Cosine Similarity",
+      previewTheme: "recommender",
       description:
         "Content-based movie recommendation system using movie metadata and cosine similarity, integrated with TMDB API for dynamic posters, ratings, genres, cast details, and reviews in an interactive Streamlit UI.",
+      highlights: [
+        "Computes similarity scores across movie metadata features using Cosine Similarity.",
+        "Fetches live posters, ratings, genres, cast details, and reviews via TMDB API.",
+        "Deployed as an interactive Streamlit application for instant movie discovery.",
+      ],
       tech: ["Python", "Pandas", "Scikit-learn", "Streamlit", "TMDB API"],
       link: "https://movie-recommender-system-8yvtu6tsg7hhggbbyamtj5.streamlit.app/",
       linkLabel: "Live Demo",
@@ -175,10 +288,16 @@ export const profileData = {
       category: "NLP / CLASSIFICATION · LIVE",
       title: "SENTRY/SCAN – Spam Email Detection System",
       badge: "97% Test Accuracy",
+      previewTheme: "spam",
       description:
         "End-to-end Spam Email Detection product using TF-IDF vectorization and Logistic Regression for real-time Spam/Ham classification with an interactive Streamlit web interface.",
+      highlights: [
+        "Achieves 97% test accuracy with TF-IDF text vectorization and Logistic Regression.",
+        "Performs real-time Spam vs. Ham email classification in a responsive Streamlit UI.",
+        "Structured preprocessing pipeline for clean tokenization and reliable inference.",
+      ],
       tech: ["Python", "Scikit-learn", "Pandas", "TF-IDF", "Streamlit"],
-      link: "https://github.com/gitanshswarnkar27-dotcom/SENTRY-SCAN",
+      link: "https://sentry-scan-m2vhjevfzhbexwqfvqxcly.streamlit.app/",
       linkLabel: "Live Demo",
     },
     {
@@ -186,8 +305,14 @@ export const profileData = {
       category: "MACHINE LEARNING",
       title: "Fraud Detection System",
       badge: "XGBoost Classifier",
+      previewTheme: "fraud",
       description:
         "Machine learning application designed to identify potentially fraudulent financial transactions using XGBoost and structured feature analysis.",
+      highlights: [
+        "Classifies high-risk financial transactions with an XGBoost gradient boosting model.",
+        "Applies structured feature analysis and preprocessing via Pandas.",
+        "Wrapped in a clean Streamlit interface for interactive transaction evaluation.",
+      ],
       tech: ["Python", "XGBoost", "Pandas", "Streamlit"],
       link: "https://github.com/gitanshswarnkar27-dotcom/Fraud-detection-App-",
       linkLabel: "GitHub Repo",
@@ -197,8 +322,14 @@ export const profileData = {
       category: "DATA ANALYTICS",
       title: "Netflix Data Analysis",
       badge: "EDA & BI Dashboard",
+      previewTheme: "netflix",
       description:
         "Exploratory data analysis uncovering Netflix content trends across genres, ratings, and release years using Python, SQL, and Power BI dashboards.",
+      highlights: [
+        "Analyzes content distribution across genres, ratings, countries, and release years.",
+        "Combines Python data cleaning with structured SQL queries for metric extraction.",
+        "Presents key catalog insights through interactive Power BI visual dashboards.",
+      ],
       tech: ["Python", "SQL", "Power BI", "Pandas"],
       link: "https://github.com/gitanshswarnkar27-dotcom/Netflix-Content-Analysis-Dashboard",
       linkLabel: "GitHub Repo",

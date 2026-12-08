@@ -1,19 +1,24 @@
 import { useEffect, useState } from "react";
-import ParticleBackground from "./components/ParticleBackground";
+import SplashPreloader from "./components/SplashPreloader";
+import OceanBackground from "./components/OceanBackground";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import About from "./components/About";
 import Experience from "./components/Experience";
+import Skills from "./components/Skills";
 import Projects from "./components/Projects";
+import Education from "./components/Education";
 import CodingProfiles from "./components/CodingProfiles";
 import Contact from "./components/Contact";
-import Footer from "./components/Footer";
+import FloatingWidgets from "./components/FloatingWidgets";
 
 const SECTION_IDS = [
   "home",
   "about",
   "experience",
+  "skills",
   "projects",
+  "education",
   "profiles",
   "contact",
 ];
@@ -35,7 +40,7 @@ export default function App() {
         }
       },
       {
-        rootMargin: "-40% 0px -45% 0px",
+        rootMargin: "-35% 0px -45% 0px",
         threshold: 0.05,
       }
     );
@@ -45,18 +50,21 @@ export default function App() {
   }, []);
 
   return (
-    <div className="relative min-h-screen bg-slate-950 text-white">
-      <ParticleBackground />
+    <div className="relative min-h-screen text-white/90">
+      <SplashPreloader />
+      <OceanBackground />
       <Navbar activeSection={activeSection} />
       <main>
         <Hero />
         <About />
         <Experience />
+        <Skills />
         <Projects />
+        <Education />
         <CodingProfiles />
-        <Contact />
       </main>
-      <Footer />
+      <Contact />
+      <FloatingWidgets />
     </div>
   );
 }
