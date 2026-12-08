@@ -224,6 +224,10 @@ export const profileData = {
       institution: "Geetanjali Institute of Technical Studies (RTU, Kota)",
       period: "2024 – 2028",
       score: "CGPA: 9.20",
+      status: "Currently Running",
+      currentYear: 3,
+      totalYears: 4,
+      yearOrdinal: "3rd",
     },
     {
       degree: "Class XII (RBSE)",
